@@ -1,0 +1,10 @@
+.env
+*.key
+*service-key*.json
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.instr/
+*Instr.ipynb
+hana_config.json
