@@ -9,6 +9,8 @@ Prepared for:
 
 Each module folder has a `README.md` with the full walkthrough: lesson text, code, saved outputs, and links to the matching [SAP Help Portal](https://help.sap.com) documentation.
 
+> **Status:** Modules 01-03 are frozen and accept no further changes (enforced by a CI check). New work goes in folders `04` and up.
+
 ## Learning path
 
 | # | Module | Focus |
